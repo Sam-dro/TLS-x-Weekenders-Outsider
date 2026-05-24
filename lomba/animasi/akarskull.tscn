@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://jgf7mawnc0qa"]
 
-[ext_resource type="Texture2D" uid="uid://ca1qryvn35mgt" path="res://latar/Untitled Project (69).png" id="1_wa8fv"]
+[ext_resource type="Texture2D" uid="uid://ca1qryvn35mgt" path="res://latar2/Untitled Project (69).png" id="1_wa8fv"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_7lct6"]
 animations = [{

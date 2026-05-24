@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://07bxxbmk1osv"]
+
+[ext_resource type="Texture2D" uid="uid://cmkhhewoqxt0i" path="res://latar3/WhatsApp Image 2026-05-24 at 12.44.37.jpeg" id="1_gb8e2"]
+
+[node name="Gerbang" type="Node2D" unique_id=1746824498]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=271547104]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1878507376]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_gb8e2")

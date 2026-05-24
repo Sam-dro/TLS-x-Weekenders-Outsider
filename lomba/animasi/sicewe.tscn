@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cq17bexgw3m2n"]
+
+[ext_resource type="Texture2D" uid="uid://hppdl6xlsp3f" path="res://latar2/reisha1.png" id="1_m460h"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cbs1r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_m460h")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="cewe" type="Node2D" unique_id=1200909665]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=306807689]
+position = Vector2(4.000061, 2.0000305)
+scale = Vector2(0.14379884, 0.16528317)
+sprite_frames = SubResource("SpriteFrames_cbs1r")

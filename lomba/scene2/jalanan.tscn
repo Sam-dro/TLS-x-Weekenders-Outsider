@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dc7fdggbuwp84"]
+
+[ext_resource type="Script" uid="uid://b815w86l8d4gh" path="res://script/jalanan.gd" id="1_ml6tw"]
+[ext_resource type="Texture2D" uid="uid://cjrqsh0ge3xqh" path="res://latar2/WhatsApp Image 2026-05-24 at 12.43.47.jpeg" id="1_w4x3o"]
+[ext_resource type="PackedScene" uid="uid://jgf7mawnc0qa" path="res://animasi/akarskull.tscn" id="2_duqrt"]
+[ext_resource type="PackedScene" uid="uid://s0bysp0kncke" path="res://scene2/dialogjalanan.tscn" id="3_duqrt"]
+
+[node name="jalanan" type="Node2D" unique_id=1891622250]
+script = ExtResource("1_ml6tw")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=933309357]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=782694910]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_w4x3o")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1150030205]
+
+[node name="Control" type="Control" parent="CanvasLayer2" unique_id=715317139]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="charr" parent="CanvasLayer2/Control" unique_id=1774950026 instance=ExtResource("2_duqrt")]
+position = Vector2(10, -229)
+scale = Vector2(1.64, 1.64)
+
+[node name="dialogjalanan" parent="CanvasLayer2" unique_id=483653954 instance=ExtResource("3_duqrt")]
