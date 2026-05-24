@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://d0fwgll5h6ix2"]
+
+[ext_resource type="Texture2D" uid="uid://db0e71wfd7byj" path="res://latar/1/BackgroundEraser_20260524_124822263 (1).png" id="1_ecuqd"]
+[ext_resource type="Texture2D" uid="uid://bepq0anraa62s" path="res://latar/1/Untitled650_20260523152429 (3).png" id="2_auuip"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pwcun"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ecuqd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_auuip")
+}],
+"loop": true,
+"name": &"default",
+"speed": 1.0
+}]
+
+[node name="char1" type="Node2D" unique_id=702592352]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=928456453]
+position = Vector2(597.9375, 333.68753)
+scale = Vector2(0.21243489, 0.24281256)
+sprite_frames = SubResource("SpriteFrames_pwcun")

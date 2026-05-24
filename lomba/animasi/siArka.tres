@@ -1,0 +1,18 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dea0jufw7mg4x"]
+
+[ext_resource type="Texture2D" uid="uid://db0e71wfd7byj" path="res://latar/1/BackgroundEraser_20260524_124822263 (1).png" id="1_kiaiq"]
+[ext_resource type="Texture2D" uid="uid://bepq0anraa62s" path="res://latar/1/Untitled650_20260523152429 (3).png" id="2_24001"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_kiaiq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_24001")
+}],
+"loop": true,
+"name": &"diamnyala",
+"speed": 2.0
+}]

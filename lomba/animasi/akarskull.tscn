@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://jgf7mawnc0qa"]
+
+[ext_resource type="Texture2D" uid="uid://ca1qryvn35mgt" path="res://latar/Untitled Project (69).png" id="1_wa8fv"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7lct6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_wa8fv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="charr" type="Node2D" unique_id=1774950026]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1192023457]
+position = Vector2(5, 1.0000305)
+scale = Vector2(0.16119786, 0.1724948)
+sprite_frames = SubResource("SpriteFrames_7lct6")

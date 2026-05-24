@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://8vfc0bslnfmw"]
+
+[ext_resource type="Script" uid="uid://b1c4uhwafpksr" path="res://script/tidur.gd" id="1_xkk5l"]
+[ext_resource type="Texture2D" uid="uid://6p0xxpewlmvl" path="res://latar/Pixel Cozy Dark Room_.jpg" id="2_oc6ps"]
+[ext_resource type="PackedScene" uid="uid://d0fwgll5h6ix2" path="res://scane/char_1.tscn" id="3_6xh08"]
+[ext_resource type="PackedScene" uid="uid://7vycg4nq4xms" path="res://scane/dialog.tscn" id="4_6sera"]
+
+[node name="scanetidur" type="Node2D" unique_id=1166354385]
+script = ExtResource("1_xkk5l")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1189426270]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=797632103]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_oc6ps")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=746108403]
+
+[node name="Control" type="Control" parent="CanvasLayer2" unique_id=1890847340]
+layout_mode = 3
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="char1" parent="CanvasLayer2/Control" unique_id=702592352 instance=ExtResource("3_6xh08")]
+position = Vector2(-932, -544)
+scale = Vector2(1.22, 1.22)
+
+[node name="Control2" type="Control" parent="CanvasLayer2" unique_id=1336631213]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -156.38501
+offset_right = -356.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="dialog" parent="CanvasLayer2" unique_id=817641778 instance=ExtResource("4_6sera")]
